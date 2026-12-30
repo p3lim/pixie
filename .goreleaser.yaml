@@ -1,7 +1,7 @@
 version: 2
 
 env:
-  - IPXE_REF=0a1d5fae46dd71ce0f7532e2b63f9538acefecab
+  - IPXE_REF=280c195e4c592a4445d3f5d96b6465da7b5d03a4
 before:
   hooks:
     # cleanup
